@@ -43,6 +43,19 @@ The resulting time-series dataset reveals major tidal-flat dynamics in the Liaoh
 
 <section class="research-card research-card--completed" markdown="1">
 
+### Long-term dynamics of coastal salt marshes in China with native decline and invasive expansion
+
+We used Landsat time series to reconstruct the distribution of dominant coastal salt-marsh vegetation across mainland China at 11 mapping epochs from 1990 to 2020. The maps trace long-term losses in native marshes alongside the expansion of invasive *Spartina alterniflora*.
+
+The interactive explorer shows grid-level native and invasive marsh areas, with province and year filters, area charts, and annual Landsat imagery for context. The paper is accepted in *Communications Earth & Environment* (DOI: `10.1038/s43247-026-04236-x`).
+
+[Open the interactive explorer](https://ee-yuekaihu0108.projects.earthengine.app/view/china-coastal-salt-marsh-explorer){: .btn .btn--primary }
+[Data and code](https://github.com/YuekaiHu/china-coastal-saltmarsh-dynamics/tree/04db12b1fbaa0b04f5a7b9d32b59950b96409b5f){: .btn }
+
+</section>
+
+<section class="research-card research-card--completed" markdown="1">
+
 ### National-scale mapping of coastal salt marshes
 
 This study developed a knowledge-based classification framework using time-series Sentinel-1 SAR observations to produce a 10-m map of coastal salt marshes across China. Annual SAR composite features were used to reduce the effects of tidal fluctuations and seasonal variability.

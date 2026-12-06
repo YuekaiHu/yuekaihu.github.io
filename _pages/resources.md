@@ -8,17 +8,20 @@ author_profile: true
 This page provides datasets, visualization tools, and reproducible resources developed for monitoring China's coastal ecosystems. Each resource will include dataset documentation, spatial and temporal coverage, data-access links, recommended citations, and an interactive Google Earth Engine explorer where available.
 
 <div class="resource-card">
-  <div class="resource-card__content">
-    <h2>China Coastal Salt Marsh Dynamics (1990–2020)</h2>
-    <p>Explore native and invasive salt-marsh area across 11 mapping epochs along mainland China. Choose a province and one or more years to view maps, compare charts, and export the selected area summaries as CSV.</p>
-    <ul>
-      <li><strong>Published resource:</strong> Derived coastal hexagon summaries and regional Earth Engine decision rules</li>
-      <li><strong>Map context:</strong> Annual cloud-filtered Landsat imagery; not used to calculate the areas shown in the App</li>
-      <li><strong>Chart scope:</strong> Grid-based provincial estimates, not the paper’s pixel-based totals</li>
-    </ul>
-    <a class="btn btn--primary" href="https://ee-yuekaihu0108.projects.earthengine.app/view/china-coastal-salt-marsh-explorer">Open the interactive explorer</a>
-    <a class="btn" href="https://github.com/YuekaiHu/china-coastal-saltmarsh-dynamics/tree/04db12b1fbaa0b04f5a7b9d32b59950b96409b5f">Data and code</a>
-    <a class="btn" href="/research/">Research overview</a>
+  <div class="resource-card__inner">
+    <img class="resource-card__image" src="/images/salt-marsh-dynamics-1990-2020.svg" alt="Native salt-marsh area declined while invasive Spartina expanded along mainland China’s coast from 1990 to 2020." loading="lazy">
+    <div class="resource-card__content">
+      <h2>China Coastal Salt Marsh Dynamics (1990–2020)</h2>
+      <p>Three decades of Landsat observations show a major shift in the composition of China’s coastal salt marshes. Native marshes declined, while invasive <em>Spartina alterniflora</em> spread across tidal flats and replaced some native vegetation. Its expansion partly offset the loss in total marsh area, making the decline of native marshes less apparent in the national total.</p>
+      <ul>
+        <li><strong>Coverage:</strong> Coastal mainland China</li>
+        <li><strong>Study period:</strong> 1990–2020, across 11 mapping epochs</li>
+        <li><strong>Research contribution:</strong> A national baseline for assessing coastal restoration and invasive-species control</li>
+      </ul>
+      <a class="btn" href="https://github.com/YuekaiHu/china-coastal-saltmarsh-dynamics">Resources</a>
+      <a class="btn" href="https://ee-yuekaihu0108.projects.earthengine.app/view/china-coastal-salt-marsh-explorer">GEE Explorer</a>
+      <span class="btn btn--inverse">Paper — Coming Soon</span>
+    </div>
   </div>
 </div>
 

@@ -8,6 +8,21 @@ author_profile: true
 This page provides datasets, visualization tools, and reproducible resources developed for monitoring China's coastal ecosystems. Each resource will include dataset documentation, spatial and temporal coverage, data-access links, recommended citations, and an interactive Google Earth Engine explorer where available.
 
 <div class="resource-card">
+  <div class="resource-card__content">
+    <h2>China Coastal Salt Marsh Dynamics (1990–2020)</h2>
+    <p>Explore native and invasive salt-marsh area across 11 mapping epochs along mainland China. Choose a province and one or more years to view maps, compare charts, and export the selected area summaries as CSV.</p>
+    <ul>
+      <li><strong>Published resource:</strong> Derived coastal hexagon summaries and regional Earth Engine decision rules</li>
+      <li><strong>Map context:</strong> Annual cloud-filtered Landsat imagery; not used to calculate the areas shown in the App</li>
+      <li><strong>Chart scope:</strong> Grid-based provincial estimates, not the paper’s pixel-based totals</li>
+    </ul>
+    <a class="btn btn--primary" href="https://ee-yuekaihu0108.projects.earthengine.app/view/china-coastal-salt-marsh-explorer">Open the interactive explorer</a>
+    <a class="btn" href="https://github.com/YuekaiHu/china-coastal-saltmarsh-dynamics/tree/04db12b1fbaa0b04f5a7b9d32b59950b96409b5f">Data and code</a>
+    <a class="btn" href="/research/">Research overview</a>
+  </div>
+</div>
+
+<div class="resource-card">
   <div class="resource-card__inner">
     <img class="resource-card__image" src="/images/salt-marsh-map.png" alt="Map of the China Coastal Salt Marsh Dataset" loading="lazy">
     <div class="resource-card__content">

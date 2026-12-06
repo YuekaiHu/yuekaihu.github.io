@@ -9,7 +9,7 @@ This page provides datasets, visualization tools, and reproducible resources dev
 
 <div class="resource-card">
   <div class="resource-card__inner">
-    <img class="resource-card__image" src="/images/salt-marsh-dynamics-1990-2020.svg" alt="Native salt-marsh area declined while invasive Spartina expanded along mainland China’s coast from 1990 to 2020." loading="lazy">
+    <img class="resource-card__image" src="/images/coastal-salt-marsh-dynamics.webp" alt="A winding tidal creek through coastal salt-marsh vegetation at dusk." loading="lazy" style="object-position: 50% 52%;">
     <div class="resource-card__content">
       <h2>China Coastal Salt Marsh Dynamics (1990–2020)</h2>
       <p>Three decades of Landsat observations show a major shift in the composition of China’s coastal salt marshes. Native marshes declined, while invasive <em>Spartina alterniflora</em> spread across tidal flats and replaced some native vegetation. Its expansion partly offset the loss in total marsh area, making the decline of native marshes less apparent in the national total.</p>

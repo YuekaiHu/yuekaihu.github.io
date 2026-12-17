@@ -41,7 +41,7 @@ This page provides datasets, visualization tools, and reproducible resources dev
         <li><strong>Status:</strong> Preparing for release</li>
       </ul>
       <span class="btn btn--inverse">Dataset — Coming Soon</span>
-      <a class="btn" href="https://ee-yuekaihu0108.projects.earthengine.app/view/china-coastal-vegetation-120-m">GEE Explorer (120 m)</a>
+      <a class="btn" href="https://ee-yuekaihu0108.projects.earthengine.app/view/china-coastal-vegetation-120-m">GEE Explorer</a>
       <a class="btn" href="https://doi.org/10.1016/j.isprsjprs.2021.01.003">Related Paper</a>
     </div>
   </div>
